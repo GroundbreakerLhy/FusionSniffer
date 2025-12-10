@@ -1,0 +1,55 @@
+{
+    "total_samples": {
+        "cnn": 4000,
+        "rnn": 4000
+    },
+    "split": {
+        "train": 0.8,
+        "test": 0.2
+    },
+    "sidechannel_features": [
+        "timing",
+        "dram_read",
+        "dram_write",
+        "l1_hit_rate",
+        "l2_transactions",
+        "l2_utilization"
+    ],
+    "op_list": [
+        "conv2d",
+        "resconv",
+        "depthconv",
+        "pooling",
+        "bn",
+        "relu",
+        "sigmoid",
+        "tanh",
+        "fcn",
+        "softmax",
+        "rnn",
+        "gru",
+        "lstm"
+    ],
+    "layer_types": {
+        "cnn": [
+            "conv2d",
+            "resconv",
+            "depthconv",
+            "pooling",
+            "bn",
+            "relu",
+            "sigmoid",
+            "tanh",
+            "fcn",
+            "softmax"
+        ],
+        "rnn": [
+            "rnn",
+            "gru",
+            "lstm",
+            "fcn",
+            "sigmoid",
+            "tanh"
+        ]
+    }
+}
